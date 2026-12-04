@@ -13,6 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+import java.net.URI
 import org.jetbrains.intellij.platform.gradle.TestFrameworkType
 import org.jetbrains.intellij.platform.gradle.tasks.*
 import org.jetbrains.intellij.platform.gradle.tasks.VerifyPluginTask
@@ -33,6 +34,11 @@ plugins {
 repositories {
   mavenCentral()
   intellijPlatform { defaultRepositories() }
+  // for pkl-messaging
+  maven {
+    name = "Maven Portal Snapshots"
+    url = URI("https://central.sonatype.com/repository/maven-snapshots/")
+  }
 }
 
 configurations { all { resolutionStrategy { failOnDynamicVersions() } } }
@@ -143,10 +149,7 @@ dependencies {
   // https://plugins.jetbrains.com/docs/intellij/kotlin-ui-dsl-version-2.html
   implementation(libs.kotlinReflect)
   implementation(libs.pklFormatter)
-
-  // dependencies of pkl-messaging (delete me after pkl-messaging is published as its own artifact)
-  implementation(libs.msgpack)
-  compileOnly(libs.errorProneAnnotations)
+  implementation(libs.pklMessaging)
 
   testImplementation(libs.assertj)
   nativePklCli?.let { (library, extension) ->

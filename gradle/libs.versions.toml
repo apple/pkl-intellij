@@ -24,6 +24,7 @@ ktfmt = "0.64"
 
 # fallback if stdlib isn't found in IntelliJ project dependencies
 pkl = "0.33.0"
+pklMessaging = "0.34.0-SNAPSHOT"
 pkl-cli = "0.33.1"
 spotless = "8.10.2"
 intellijTestPlatform = "243.21565.193"
@@ -43,6 +44,7 @@ pklCliLinuxAmd64 = { group = "org.pkl-lang", name = "pkl-cli-linux-amd64", versi
 pklCliWindowsAmd64 = { group = "org.pkl-lang", name = "pkl-cli-windows-amd64", version.ref = "pkl-cli" }
 pklFormatter = { group = "org.pkl-lang", name = "pkl-formatter", version.ref = "pkl" }
 pklStdLib = { group = "org.pkl-lang", name = "pkl-stdlib", version.ref = "pkl" }
+pklMessaging = { group = "org.pkl-lang", name = "pkl-messaging", version.ref = "pklMessaging" }
 
 # dependencies of pkl-messaging (delete me after pkl-messaging is published as its own artifact)
 errorProneAnnotations = { group = "com.google.errorprone", name = "error_prone_annotations", version.ref = "errorProne" }
