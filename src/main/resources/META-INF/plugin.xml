@@ -21,6 +21,30 @@
     ]]></description>
   <!-- language=html -->
   <change-notes><![CDATA[
+    <b>0.39.0</b>
+    <ul>
+      <li>Add support for resolving modules through external readers. External readers declared in a <code>PklProject</code> file, or configured through editor settings (Settings &gt; Languages &amp; Frameworks &gt; Pkl), will be resolved and analyzed</li>
+      <li>Fix subscript reference access</li>
+      <li>Prevent background download task hang when Pkl CLI fails to start</li>
+    </ul>
+    <b>0.38.0</b>
+    <ul>
+      <li>Add support for <code>this</code> as a type</li>
+      <li>Add support for expanded generic methods</li>
+      <li>Add completions for module names</li>
+      <li>Add support for <code>String</code>/<code>List</code>/<code>Set</code>/<code>Map.isNotEmpty</code> constraints</li>
+      <li>Add support for new XDG style paths in Pkl 0.33</li>
+      <li>Update diagnostics for abstract elements</li>
+      <li>Update fallback standard library to Pkl 0.33.0</li>
+      <li>Fix stale cache after downloading dependencies</li>
+      <li>Fix <code>CachedValue</code> error caused by missing dependencies</li>
+      <li>Fix resolving of transitive modulepath imports</li>
+      <li>Fix Pkl CLI download URLs</li>
+      <li>Fix Pkl CLI download URLs for x86-64 and Windows</li>
+      <li>Fix resolution of quoted identifiers</li>
+      <li>Fix parsing of chained amends that start with <code>new</code></li>
+      <li>Fix resolution of amended fixed properties</li>
+    </ul>
     <b>0.37.1</b>
     <ul>
       <li>Fix and issue where read-only project dirs are sync'd</li>

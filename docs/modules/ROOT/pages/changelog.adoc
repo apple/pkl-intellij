@@ -1,5 +1,27 @@
 = Changelog
 
+[[release-0.39.0]]
+== 0.39.0 (2026-12-10)
+
+=== Additions
+
+* Add support for resolving modules through external readers (https://github.com/apple/pkl-intellij/pull/295[#295]).
++
+External readers which are declared in a `PklProject` file, or configured through editor settings, will be resolved and analyzed.
+Editor settings can be found in Settings > Languages & Frameworks > Pkl.
+
+=== Fixes
+
+* Fix subscript reference access (https://github.com/apple/pkl-intellij/pull/293[#293]).
+* Prevent background download task hang when Pkl CLI fails to start (https://github.com/apple/pkl-intellij/pull/294[#294]).
+
+=== Contributors ❤️
+
+We would like to thank the contributors to this release (in alphabetical order):
+
+* https://github.com/bioball[@bioball]
+* https://github.com/mangeshraut712[@mangeshraut712]
+
 [[release-0.38.0]]
 == 0.38.0 (2026-11-06)
 
