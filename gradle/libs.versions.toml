@@ -26,7 +26,7 @@ ktfmt = "0.64"
 pkl = "0.33.0"
 pklMessaging = "0.34.0-SNAPSHOT"
 pkl-cli = "0.33.1"
-spotless = "8.10.2"
+spotless = "8.12.0"
 intellijTestPlatform = "243.21565.193"
 
 # dependencies of pkl-messaging (delete me after pkl-messaging is published as its own artifact)
