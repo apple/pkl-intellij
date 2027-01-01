@@ -30,7 +30,7 @@ spotless = "8.10.2"
 intellijTestPlatform = "243.21565.193"
 
 # dependencies of pkl-messaging (delete me after pkl-messaging is published as its own artifact)
-errorProne = "2.50.0"
+errorProne = "2.54.0"
 msgpack = "0.9.12"
 
 [libraries] # ordered alphabetically
