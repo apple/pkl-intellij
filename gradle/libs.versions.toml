@@ -23,7 +23,7 @@ kotlinx = "1.11.0"
 ktfmt = "0.64"
 
 # fallback if stdlib isn't found in IntelliJ project dependencies
-pkl = "0.33.0"
+pkl = "0.33.2"
 pklMessaging = "0.34.0-SNAPSHOT"
 pkl-cli = "0.33.1"
 spotless = "8.10.2"
